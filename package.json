@@ -1,0 +1,22 @@
+{
+  "name": "deltahash-auto-bot",
+  "version": "3.0.0",
+  "description": "DeltaHash Auto Mining Bot - Multi-account with Android/Desktop auto-detection",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "keywords": [
+    "deltahash",
+    "mining",
+    "bot",
+    "airdrop",
+    "crypto"
+  ],
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0",
+    "https-proxy-agent": "^7.0.0",
+    "ws": "^8.16.0"
+  }
+}
